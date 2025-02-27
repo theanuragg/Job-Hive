@@ -5,8 +5,8 @@
   "type": "module",
   "homepage": ".",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && node generate-sitemap.js && vite build",
     "lint": "eslint .",
     "preview": "vite preview --port 5173 --host"
   },
@@ -42,6 +42,7 @@
     "react-router-dom": "^6.26.2",
     "redux-persist": "^6.0.0",
     "server": "file:..",
+    "sitemap": "^8.0.0",
     "sonner": "^1.5.0",
     "tailwind-merge": "^2.5.2",
     "tailwindcss-animate": "^1.0.7",
